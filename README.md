@@ -12,13 +12,13 @@ no capital.
 
 ## The playbook
 
-> Hour 1 today: ask your agent to list 100 businesses and creators who posted a video in the last 14 days but have weak captions or slow hooks. Cost: $0, your laptop, free tiers.
+> Hour 1 today: your agent lists 40 plumbers, HVAC and electrician firms nearby whose reviews say "never called back" or "still waiting on a quote". Cost: $0. Your phone, free tiers.
 >
-> Offer one thing: 5 short clips, captioned and hooked, for $200, delivered in 48 hours. Agent cuts a free 30-second sample from their own footage for each reply.
+> Offer one thing: an agent that texts back every missed call within a minute, books the job, then chases open quotes and unpaid invoices until they answer. $260 setup, paid upfront by card link before work starts.
 >
-> Days 1-5: you send 30 DMs a day (150 total). Agent drafts each DM around a hook for their last video, tracks replies, cuts samples same day. Allow for failure: expect about 20 replies, 10 sample requests, 5 paid packs. That is 5 x $200 = $1,000.
+> Days 1-2: walk in or call all 40. Demo live: ring the demo number, watch the text land. Allow for failure: 40 approached, about 12 demos, 4 paid. 4 x $260 = $1,040; after card fees about $1,009 lands this week.
 >
-> Days 2-7: agent edits, captions, adds hooks, schedules delivery. You review and send. Take 50% upfront by direct bank transfer (no platform fee), rest on delivery, so cash lands in-week. If a prospect says no, agent logs why and you replace them next morning. No audience needed; the sample sells.
+> Same evening your agent builds each setup on free tiers, loads their prices and hours, tests it with you; live next morning. Days 3-7 it answers, books, chases and logs every job; you review the log nightly and replace each no next morning. One recovered job pays the fee, so the demo sells.
 
 ## How it runs
 
