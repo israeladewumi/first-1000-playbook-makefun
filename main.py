@@ -1,7 +1,7 @@
 import os
 
 ENTRY_TEXT = (
-    "Hour 1 today: ask your agent to list 100 local businesses and small creators "
+    "Hour 1 today: ask your agent to list 100 businesses and creators "
     "who posted a video in the last 14 days but have weak captions or slow hooks. "
     "Cost: $0, your laptop, free tiers.\n"
     "\n"
@@ -16,7 +16,7 @@ ENTRY_TEXT = (
     "\n"
     "Days 2-7: agent edits, captions, adds hooks, schedules delivery. You review "
     "and send. Take 50% upfront by direct bank transfer (no platform fee), rest "
-    "on delivery, so cash lands inside the week. If a prospect says no, agent "
+    "on delivery, so cash lands in-week. If a prospect says no, agent "
     "logs why and you replace them next morning. No audience needed; the sample sells."
 )
 
